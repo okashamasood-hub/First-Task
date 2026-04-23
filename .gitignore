@@ -31,8 +31,6 @@
 **/.nyc_output/
 
 # Env files (keep an .env.example in repo instead)
-.env
-.env.*
 
 # OS / editor
 .DS_Store
@@ -40,7 +38,6 @@ Thumbs.db
 ehthumbs.db
 Desktop.ini
 
-.vscode/
 .idea/
 
 # Runtime data
@@ -48,3 +45,7 @@ Desktop.ini
 **/*.seed
 **/*.pid.lock
 
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
